@@ -2,7 +2,7 @@
 
 Análise de 99.441 pedidos do e-commerce brasileiro Olist, em Power BI.
 
-![Dashboard de Vendas — Olist](dashboard-olist.png)
+![Dashboard de Vendas — Olist](Captura%20de%20tela%202026-12-08%20113008.png)
 
 ## Resultados
 
