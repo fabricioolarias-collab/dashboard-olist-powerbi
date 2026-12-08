@@ -34,7 +34,9 @@ Os valores são brutos (todos os status, incluindo pedidos cancelados, menos de 
 
 ## Arquivo do Power BI
 
-O arquivo `Projeto_Olist_Dashboard_Vendas.pbix` será adicionado aqui quando couber no limite de envio. Para abrir, basta ter o Power BI Desktop instalado (grátis).
+Baixe o arquivo do projeto aqui: [ProjetoOlist.pbix (Google Drive)](https://drive.google.com/file/d/1jipL-4fekkOeEYyOvg_JbmVNPIiznayL/view?usp=sharing)
+
+Para abrir, basta ter o Power BI Desktop instalado (grátis).
 
 ## Fonte
 
